@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "miragevisuals",
+	"version": "${version}",
+	"name": "miragevisuals",
+	"description": "miragevisuals — visual-first Fabric utility client for Minecraft 1.21.4 (glassmorphism ClickGUI, HUD, particles, post-process shaders).",
+	"authors": [
+		"peekq"
+	],
+	"contact": {
+		"homepage": "https://miragevisuals.dev",
+		"sources": "https://github.com/peekq/miragevisuals"
+	},
+	"license": "ARR",
+	"icon": "assets/miragevisuals/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"dev.miragevisuals.MirageVisuals"
+		],
+		"client": [
+			"dev.miragevisuals.client.MirageVisualsClient"
+		]
+	},
+	"mixins": [
+		"miragevisuals.mixins.json",
+		{
+			"config": "miragevisuals.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
